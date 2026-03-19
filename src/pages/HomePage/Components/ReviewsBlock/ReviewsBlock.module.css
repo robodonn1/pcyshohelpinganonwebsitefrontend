@@ -1,0 +1,93 @@
+.reviewsBlockBg {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.reviewsBlockBg h1 {
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleSize);
+
+    transition: scale 0.4s;
+
+    &:hover {
+        scale: 1.02;
+    }
+}
+
+.reviewsBlockBg>button {
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--textSize);
+
+    background-color: var(--buttonColor);
+    color: var(--textButtonColor);
+
+    padding: 10px 20px;
+    border-radius: 16px;
+    border: 0;
+
+    box-shadow: 0px 4px 8px 0px var(--transparentTextShadowColor);
+
+    transition: translate 0.2s, box-shadow 0.2s, filter 0.35s;
+
+    &:hover {
+        filter: brightness(0.95);
+    }
+
+    &:active {
+        filter: brightness(0.9);
+        translate: 0px 4px;
+        box-shadow: 0px 0px 0px 0px var(--transparentTextShadowColor);
+    }
+}
+
+.reviewsBlock {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.reviewsBlock button {
+    width: 50px;
+    height: 50px;
+
+    background-color: var(--buttonColor);
+    color: var(--textButtonColor);
+
+    border-radius: 50%;
+    border: 0;
+
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--textElementSize);
+
+    box-shadow: 0px 4px 8px 0px var(--transparentTextShadowColor);
+
+    transition: translate 0.2s, box-shadow 0.2s, filter 0.35s;
+
+    &:hover {
+        filter: brightness(0.95);
+    }
+
+    &:active {
+        filter: brightness(0.9);
+        translate: 0px 4px;
+        box-shadow: 0px 0px 0px 0px var(--transparentTextShadowColor);
+    }
+}
+
+.reviews {
+    display: flex;
+    gap: 40px;
+
+    max-width: 794px;
+    padding: 10px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}

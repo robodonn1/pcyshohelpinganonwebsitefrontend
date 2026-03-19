@@ -1,0 +1,112 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container h1 {
+    text-align: center;
+    margin: 30px auto;
+    font-size: var(--titleElementSize);
+    font-family: 'Comfortaa', sans-serif;
+    color: var(--textColor);
+    text-align: center;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    padding: 8px 16px;
+    border: none;
+    background: var(--mainColor);
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+}
+
+.tabs button.activeTab {
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px 0px var(--textSecondColor);
+    font-family: 'Montserrat', sans-serif;
+    background: var(--buttonColor);
+    color: var(--textButtonColor);
+}
+
+.createBtn {
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    background: var(--buttonSecondColor);
+    color: var(--textButtonColor);
+    box-shadow: 0px 2px 8px 0px var(--textSecondColor);
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    border: 1px solid var(--elementColor);
+    padding: 8px;
+    text-align: left;
+}
+
+.table th {
+    background-color: var(--elementSecondColor);
+}
+
+.error {
+    color: red;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 400px;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}

@@ -1,0 +1,16 @@
+.tag {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSubSize);
+    color: var(--textButtonColor);
+
+    padding: 5px;
+    margin: 0;
+    background-color: var(--buttonColor);
+    border-radius: 8px;
+
+    filter: saturate(3);
+
+    transition: scale 0.2s, filter 0.2s;
+}

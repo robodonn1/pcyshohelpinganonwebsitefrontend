@@ -1,0 +1,10 @@
+.homePageBg {}
+
+.homePage {
+    width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 180px;
+    margin: 180px auto;
+}
+

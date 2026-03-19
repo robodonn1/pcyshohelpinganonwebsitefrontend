@@ -1,0 +1,41 @@
+:root {
+    --mainColor: #FDF8F2;
+    --secondColor: #FEFCFA;
+    --thirdColor: #FDF7F2;
+
+    --textColor: #191816;
+    --textSecondColor: #888277;
+    --textButtonColor: #F3F2F2;
+
+    --buttonColor: #FEB5A1;
+    --buttonSecondColor: #E1A0C3;
+
+    --elementColor: #FCEAE3;
+    --elementSecondColor: #F1E2EC;
+
+    --logoTitleColor: #C79586;
+    --logoTextColor: #FEBEAB;
+
+    --transparentTextShadowColor: #FEB5A1;
+
+    --titleSize: 60px;
+    --titleElementSize: 48px;
+    --titleSubSize: 32px;
+    --titleInSize: 28px;
+
+    --textSize: 24px;
+    --textElementSize: 18px;
+    --textSubSize: 14px;
+    --textMiniSize: 10px;
+}
+
+*{
+    margin: 0 auto;
+    padding: 0;
+
+    user-select: none;
+}
+
+body{
+    background-color: var(--mainColor);
+}

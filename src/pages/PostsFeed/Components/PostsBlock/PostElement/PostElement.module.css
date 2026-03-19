@@ -1,0 +1,319 @@
+.post {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 753px;
+    padding: 20px;
+
+    background-color: var(--secondColor);
+    box-shadow: 0px 4px 8px var(--textSecondColor);
+    border-radius: 16px;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s, box-shadow 0.2s;
+
+    &:hover{
+        background-color: var(--thirdColor);
+        box-shadow: 0px 4px 16px var(--textSecondColor)
+    }
+}
+
+.postTop {
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.postTopTop {
+    margin: 0;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.postAuthor {
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.postAuthor img {
+    width: 30px;
+    height: 30px;
+
+    border-radius: 50%;
+}
+
+.postAuthorData {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.postAuthorData h1 {
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 700;
+    font-size: var(--textSubSize);
+    color: var(--textColor);
+}
+
+.postAuthorData span {
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 700;
+    font-size: var(--textMiniSize);
+    color: var(--textColor);
+}
+
+.postAuthorData {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textMiniSize);
+    color: var(--textSecondColor);
+}
+
+.postTopTop>div:nth-child(2) {
+    margin: 0;
+
+    display: flex;
+    justify-content: flex-end;
+}
+
+.postTopTop>div>h1 {
+    margin: 0;
+
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 700;
+    font-size: var(--textSize);
+    color: var(--textColor);
+
+    transition: scale 0.2s, filter 0.2s;
+
+    &:hover {
+        scale: 1.05;
+        filter: invert(0.2);
+    }
+
+    &:active {
+        scale: 1.04;
+        filter: invert(0.5);
+    }
+}
+
+.postCategory {
+    margin: 0;
+
+    display: flex;
+    gap: 10px;
+}
+
+.postCategory h1 {
+    margin: 0;
+
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 400;
+    font-size: var(--textElementSize);
+    color: var(--textButtonColor);
+
+    padding: 5px 10px;
+    background-color: var(--buttonSecondColor);
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 1px var(--elementSecondColor);
+}
+
+.postData {
+    margin: 0;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.postDataText {
+    margin: 0;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.postDataText h1 {
+    margin: 0;
+    width: 100%;
+
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 700;
+    font-size: var(--titleSubSize);
+    color: var(--textColor);
+}
+
+.postDataText p {
+    margin: 0;
+    width: 100%;
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textElementSize);
+    color: var(--textColor);
+}
+
+.postDataImages {
+    display: grid;
+    gap: 8px;
+    /* отступ между картинками */
+    margin-top: 12px;
+    background-color: var(--elementColor, #f0f0f0);
+    /* фон, если картинки не загрузились или есть пустота */
+    border-radius: 12px;
+    padding: 8px;
+    /* внутренний отступ, чтобы фон был виден вокруг картинок */
+}
+
+.noImage{
+    display: none;
+}
+
+.imageWrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #e0e0e0;
+    /* фон на время загрузки */
+    aspect-ratio: 16 / 9;
+    /* единое соотношение сторон, можно изменить */
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.imageWrapper:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.imageWrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* обрезаем, чтобы заполнить область */
+    display: block;
+}
+
+/* ---- Сетки для разного количества ---- */
+/* Одна картинка — занимает всю ширину, высота автоматически (но мы задали aspect-ratio у wrapper) */
+.oneImage {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+/* Две картинки — две колонки одинаковой ширины */
+.twoImages {
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Три картинки — первый ряд: две, второй: одна по центру (можно сделать все в ряд, но классика) */
+.threeImages {
+    grid-template-columns: 1fr 1fr;
+}
+
+.threeImages .imageWrapper:first-child {
+    grid-column: span 2;
+    /* первая картинка на всю ширину первого ряда */
+}
+
+.threeImages .imageWrapper:nth-child(2),
+.threeImages .imageWrapper:nth-child(3) {
+    grid-column: span 1;
+    /* остальные по одной колонке */
+}
+
+/* Четыре картинки — сетка 2x2 */
+.fourImages {
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Пять и более — сетка 3 колонки, все картинки одинаковые */
+.manyImages {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Для 5 картинок последняя будет одна во втором ряду — но это ок */
+
+.likeandfavorite {
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.likeandfavorite form {
+    margin: 0;
+}
+
+.likeandfavorite button {
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    border: 0;
+    background-color: transparent;
+}
+
+.likeandfavorite button img {
+    width: 20px;
+    height: 20px;
+
+    margin: 0;
+}
+
+
+.likeandfavorite button p {
+    margin: 0;
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSubSize);
+    width: 12px;
+    color: var(--textColor);
+}
+
+.postDataTags {
+    margin: 0;
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.postDataTags p {
+    margin: 0;
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textMiniSize);
+    color: var(--textSecondColor);
+}

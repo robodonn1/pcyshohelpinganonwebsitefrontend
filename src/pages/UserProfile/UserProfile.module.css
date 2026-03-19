@@ -1,0 +1,279 @@
+/* UserProfile.module.css */
+
+.userProfile {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: var(--secondColor);
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--textColor);
+}
+
+/* Блок аватара */
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    border: 1px solid var(--elementColor);
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--elementColor);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.userInfoText h1 {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 2rem;
+    color: var(--textColor);
+    margin: 0 0 8px 0;
+}
+
+.userInfoText p {
+    font-size: 1.2rem;
+    color: var(--textSecondColor);
+    margin: 0;
+}
+
+/* Кнопка админ-панели */
+.adminButton {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: var(--buttonColor);
+    color: var(--textButtonColor);
+    border: none;
+    border-radius: 20px;
+    font-size: var(--textMiniSize);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 5px var(--transparentTextShadowColor);
+}
+
+.adminButton:hover {
+    background-color: var(--buttonSecondColor);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px var(--buttonColor);
+}
+
+/* Общие карточки информации */
+.userConfidential,
+.doctorConfidential,
+.usersLicense {
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid var(--thirdColor);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* Заголовок карточки с ссылкой */
+.blockHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.blockHeader .blockTitle {
+    margin: 0;
+    border-left: 5px solid var(--elementColor);
+    padding-left: 15px;
+    font-size: 1.8rem;
+}
+
+.blockHeader a {
+    text-decoration: none;
+    color: var(--buttonColor);
+    font-weight: 500;
+    font-size: var(--textSubSize);
+    transition: color 0.2s, transform 0.2s;
+    white-space: nowrap;
+}
+
+.blockHeader a:hover {
+    color: var(--buttonSecondColor);
+    transform: translateY(-2px);
+}
+
+.blockTitle {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 1.8rem;
+    color: var(--textColor);
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--elementColor);
+    padding-left: 15px;
+}
+
+/* Сообщение об отсутствии данных */
+.noData {
+    text-align: center;
+    color: var(--textSecondColor);
+    font-style: italic;
+    padding: 20px;
+    background-color: var(--thirdColor);
+    border-radius: 12px;
+}
+
+/* Кнопка "Стать доктором" */
+.beaDcotro {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.beaDcotro button {
+    margin: 0 auto;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: var(--textElementSize);
+    cursor: pointer;
+    transition: all 0.3s;
+    background: var(--buttonColor);
+    color: var(--textButtonColor);
+    box-shadow: 0 4px 10px var(--transparentTextShadowColor);
+    min-width: 200px;
+}
+
+.beaDcotro button:hover {
+    background: var(--buttonSecondColor);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px var(--buttonColor);
+}
+
+/* Таблицы информации */
+.infoTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.infoRow {
+    border-bottom: 1px solid var(--thirdColor);
+}
+
+.infoRow:last-child {
+    border-bottom: none;
+}
+
+.infoLabel {
+    font-weight: 600;
+    color: var(--textSecondColor);
+    padding: 12px 10px 12px 0;
+    width: 200px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.infoValue {
+    font-weight: 400;
+    color: var(--textColor);
+    padding: 12px 0 12px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Блок постов */
+.usersPosts {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.usersPosts .blockTitle {
+    margin-bottom: 10px;
+}
+
+/* Скрытые данные (для случая showConfidential = false) */
+.userProfile>p:first-of-type {
+    color: var(--textSecondColor);
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .userProfile {
+        padding: 15px;
+        margin: 20px;
+    }
+
+    .userInfo {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .userInfoText h1 {
+        font-size: 1.8rem;
+    }
+
+    .blockHeader {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .blockHeader .blockTitle {
+        font-size: 1.5rem;
+        border-left-width: 3px;
+        padding-left: 10px;
+    }
+
+    .blockHeader a {
+        align-self: flex-start;
+        margin-left: 15px;
+    }
+
+    .infoLabel {
+        width: 120px;
+        padding: 8px 5px 8px 0;
+        font-size: 0.9rem;
+    }
+
+    .infoValue {
+        padding: 8px 0 8px 5px;
+        font-size: 0.9rem;
+    }
+
+    .infoTable {
+        font-size: 0.9rem;
+    }
+
+    .userConfidential,
+    .doctorConfidential,
+    .usersLicense {
+        padding: 15px;
+    }
+
+    .avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .beaDcotro button {
+        width: 100%;
+        min-width: unset;
+        font-size: var(--textSubSize);
+    }
+
+    .adminButton {
+        width: 100%;
+    }
+}

@@ -1,0 +1,132 @@
+.howItWork {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.howTitle {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.howTitle h1 {
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleSize);
+
+    color: var(--textColor);
+
+    transition: scale 0.4s;
+
+    &:hover {
+        scale: 1.01;
+    }
+}
+
+.howTitle p {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSize);
+
+    color: var(--textSecondColor);
+
+    transition: scale 0.4s;
+
+    &:hover {
+        scale: 1.02;
+    }
+}
+
+.howSteps {
+    display: flex;
+    gap: 20px;
+}
+
+.howStep {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    border-radius: 16px;
+    box-shadow: 0px 4px 8px 0px #00000033;
+
+    padding: 20px;
+
+    transition: scale 0.4s;
+
+    &:hover {
+        scale: 1.01;
+    }
+}
+
+.stepNum {
+    position: absolute;
+
+    border-radius: 50%;
+    background-color: var(--buttonColor);
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    translate: 330px -45px;
+}
+
+.stepNum h2 {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--titleInSize);
+
+    text-align: center;
+
+    color: var(--textButtonColor);
+}
+
+.howIcon {
+    width: 85px;
+    height: 80px;
+
+    display: block;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--buttonColor);
+
+    border-radius: 8px;
+}
+
+.howText {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.howText h3 {
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleInSize);
+
+    text-align: center;
+
+    color: var(--textColor);
+}
+
+.howText p {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textElementSize);
+
+    text-align: center;
+
+    color: var(--textSecondColor);
+}

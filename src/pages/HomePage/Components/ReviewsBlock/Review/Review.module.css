@@ -1,0 +1,119 @@
+.review {
+    min-height: 247px;
+    min-width: 734px;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background-color: var(--secondColor);
+    border-radius: 16px;
+    box-shadow: 0px 4px 8px var(--textSecondColor);
+
+    scale: 0.9;
+
+    transition: scale 0.4s;
+
+    &:hover {
+        scale: 1.00;
+    }
+}
+
+.reviewTop {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.reviewTop h3 {
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: italic;
+    font-size: var(--titleSubSize);
+
+    width: 100%;
+
+    color: var(--textColor);
+}
+
+.reviewTop p {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textElementSize);
+
+    color: var(--textColor);
+
+    max-height: 157px;
+    width: 100%;
+    translate: 0px -10px;
+    overflow-y: hidden;
+}
+
+.reviewBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    width: 100%;
+}
+
+.reviewUser {
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reviewUser img {
+    width: 60px;
+    height: 60px;
+
+    background-color: var(--textSecondColor);
+    border-radius: 50%;
+}
+
+.reviewUserInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+}
+
+.reviewUserInfo h4 {
+    margin: 0;
+
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 700;
+    font-size: var(--textElementSize);
+
+    color: var(--textColor);
+}
+
+.reviewUserInfo p {
+    margin: 0;
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSubSize);
+
+    color: var(--textSecondColor);
+}
+
+.reviewDate {
+    margin: 0;
+}
+
+.reviewDate p {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSubSize);
+
+    color: var(--textSecondColor);
+}

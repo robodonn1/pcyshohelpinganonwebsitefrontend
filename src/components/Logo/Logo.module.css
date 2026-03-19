@@ -1,0 +1,56 @@
+.logo {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+
+    cursor: pointer;
+
+    transition: scale 0.3s, translate 0.15s;
+
+    &:hover{
+        scale: 1.01;
+    }
+
+    &:active{
+        translate: 0px 0.5px;
+    }
+}
+
+.logo img {
+    margin: 0;
+}
+
+.logoText {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+.logoText h1 {
+    margin: 0;
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+
+    translate: 0px -7px;
+
+    font-size: var(--textSize);
+    color: var(--logoTitleColor);
+}
+
+.logoText>p {
+    margin: 0;
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    position: absolute;
+    translate: 0px 15px;
+
+    font-size: var(--textElementSize);
+    color: var(--logoTextColor);
+}

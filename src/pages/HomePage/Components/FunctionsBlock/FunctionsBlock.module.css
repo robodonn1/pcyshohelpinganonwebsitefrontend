@@ -1,0 +1,131 @@
+.functions {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.community,
+.specizalists {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+}
+
+.community button,
+.specizalists button {
+    margin: 0;
+
+    padding: 15px 0px;
+
+    border: 0;
+    border-radius: 16px;
+
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleSubSize);
+
+    color: var(--textButtonColor);
+
+    transition: scale 0.35s, filter 0.35s;
+
+    &:hover {
+        scale: 1.01;
+        filter: brightness(0.98);
+    }
+
+    &:active {
+        scale: 1.015;
+        filter: brightness(0.95);
+    }
+}
+
+.community button {
+    background-color: var(--buttonColor);
+}
+
+.specizalists button {
+    background-color: var(--buttonSecondColor);
+}
+
+.communityTextBlock,
+.specizalistsTextBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+    padding: 20px;
+    border-radius: 16px;
+
+    transition: scale 0.35s;
+
+    &:hover {
+        scale: 1.01;
+    }
+}
+
+.communityTextBlock {
+    background-color: var(--elementColor);
+}
+
+.specizalistsTextBlock {
+    background-color: var(--elementSecondColor);
+}
+
+.communityIcon,
+.specizalistsIcon {
+    margin: 0;
+
+    width: 90px;
+    height: 90px;
+
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.communityIcon {
+    background-color: var(--buttonColor);
+}
+
+.specizalistsIcon {
+    background-color: var(--buttonSecondColor);
+}
+
+.communityText,
+.specizalistsText {
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.communityText h2,
+.specizalistsText h2 {
+    margin: 0;
+
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleElementSize);
+
+    color: var(--textColor);
+}
+
+.communityText p,
+.specizalistsText p {
+    margin: 0;
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSize);
+
+    color: var(--textColor);
+}

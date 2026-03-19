@@ -1,0 +1,38 @@
+footer {
+    width: 100%;
+    padding: 60px 0px;
+    box-shadow: 0px -1px 16px -6px var(--textSecondColor);
+    margin-top: 60px;
+}
+
+.footer {
+    width: 1200px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.footerInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footerInfo>p {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    width: 387px;
+
+    text-align: center;
+    font-size: var(--textElementSize);
+
+    color: var(--textSecondColor);
+
+    transition: scale 0.4s;
+
+    &:hover {
+        scale: 1.01;
+    }
+}

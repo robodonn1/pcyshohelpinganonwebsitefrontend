@@ -1,0 +1,45 @@
+.postburger {
+    position: absolute;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 0px;
+
+    border-radius: 16px;
+    background-color: var(--elementSecondColor);
+    translate: 50px 25px;
+
+    transition: padding 2s;
+}
+
+.postburger form {
+    width: 100%;
+}
+
+.postburger button {
+    width: 100%;
+
+    padding: 5px;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--buttonSecondColor);
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSubSize);
+    color: var(--textButtonColor);
+
+    transition: scale 0.2s, filter 0.2s;
+
+    &:hover{
+        filter: brightness(0.98);
+        scale: 1.05;
+    }
+
+    &:active{
+        filter: brightness(0.95);
+        scale: 1.04;
+    }
+}

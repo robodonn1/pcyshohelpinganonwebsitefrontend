@@ -1,0 +1,58 @@
+/* AdminUserPostsPage.module.css */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--textColor);
+}
+
+.container h1 {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: var(--titleInSize);
+    color: var(--logoTitleColor);
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.error {
+    background-color: var(--thirdColor);
+    color: #b33c3c;
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #f5c6cb;
+    text-align: center;
+    font-size: var(--textSubSize);
+}
+
+.postsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Empty message */
+.container p {
+    text-align: center;
+    color: var(--textSecondColor);
+    font-size: var(--textElementSize);
+    margin-top: 40px;
+    font-style: italic;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .container h1 {
+        font-size: var(--textElementSize);
+    }
+
+    .postsGrid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}

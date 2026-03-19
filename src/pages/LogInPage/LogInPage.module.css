@@ -1,0 +1,158 @@
+/* DoctorConfidential.module.css */
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px 30px;
+    background-color: var(--secondColor);
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--textColor);
+}
+
+.title {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: var(--titleInSize);
+    color: var(--logoTitleColor);
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.loading {
+    text-align: center;
+    padding: 20px;
+    color: var(--textSecondColor);
+    font-style: italic;
+    font-size: var(--textSubSize);
+}
+
+.error {
+    background-color: var(--thirdColor);
+    color: #b33c3c;
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #f5c6cb;
+    text-align: center;
+    font-size: var(--textSubSize);
+}
+
+.success {
+    background-color: var(--thirdColor);
+    color: var(--textColor);
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid var(--elementSecondColor);
+    text-align: center;
+    font-size: var(--textSubSize);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.label {
+    font-weight: 600;
+    font-size: var(--textSubSize);
+    color: var(--textSecondColor);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.input,
+.select {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: var(--secondColor);
+    border: 2px solid var(--elementColor);
+    border-radius: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: var(--textSubSize);
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.input:focus,
+.select:focus {
+    outline: none;
+    border-color: var(--buttonColor);
+    box-shadow: 0 0 0 3px var(--transparentTextShadowColor);
+}
+
+.select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+    padding-right: 40px;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: var(--textElementSize);
+    cursor: pointer;
+    transition: all 0.3s;
+    background: var(--buttonColor);
+    color: var(--textButtonColor);
+    box-shadow: 0 4px 10px var(--transparentTextShadowColor);
+    min-width: 200px;
+}
+
+.button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px var(--buttonColor);
+}
+
+.button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 25px 20px;
+        margin: 20px;
+    }
+
+    .title {
+        font-size: var(--textSize);
+    }
+
+    .input,
+    .select {
+        padding: 10px 14px;
+        font-size: var(--textMiniSize);
+    }
+
+    .button {
+        width: 100%;
+        font-size: var(--textSubSize);
+    }
+
+    .actions {
+        justify-content: stretch;
+    }
+}

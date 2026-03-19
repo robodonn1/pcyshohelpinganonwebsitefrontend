@@ -1,0 +1,221 @@
+/* AddConfidentialPage.module.css */
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 40px 30px;
+    background-color: var(--secondColor);
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--textColor);
+}
+
+.container h1 {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: var(--titleInSize);
+    color: var(--logoTitleColor);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Уведомления */
+.success {
+    background-color: var(--thirdColor);
+    color: var(--textColor);
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid var(--elementSecondColor);
+    text-align: center;
+    font-size: var(--textSubSize);
+}
+
+.error {
+    background-color: var(--thirdColor);
+    color: #b33c3c;
+    /* красноватый оттенок для ошибок */
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #f5c6cb;
+    text-align: center;
+    font-size: var(--textSubSize);
+}
+
+/* Форма */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.formGroup label {
+    font-weight: 600;
+    font-size: var(--textSubSize);
+    color: var(--textSecondColor);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Поля ввода (text, textarea, date) */
+.formGroup input[type="text"],
+.formGroup input[type="date"],
+.formGroup textarea {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: var(--secondColor);
+    border: 2px solid var(--elementColor);
+    border-radius: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: var(--textSubSize);
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+    outline: none;
+    border-color: var(--buttonColor);
+    box-shadow: 0 0 0 3px var(--transparentTextShadowColor);
+}
+
+.formGroup textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Чекбоксы и радио-кнопки */
+.formGroup .checkboxLabel,
+.formGroup .radioGroup {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: var(--textSubSize);
+    color: var(--textColor);
+    text-transform: none;
+    font-weight: 400;
+}
+
+.formGroup input[type="checkbox"],
+.formGroup input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: var(--buttonColor);
+    margin: 0;
+}
+
+/* Контейнер для радиокнопок (да/нет) */
+.radioGroup {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 5px;
+}
+
+.radioGroup label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 400;
+    text-transform: none;
+    font-size: var(--textSubSize);
+    color: var(--textColor);
+    cursor: pointer;
+}
+
+/* Превью аватара */
+.avatarPreview {
+    margin-bottom: 10px;
+}
+
+.avatarPreview img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--buttonColor);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Поле загрузки файла */
+.formGroup input[type="file"] {
+    padding: 10px 0;
+    font-size: var(--textMiniSize);
+    color: var(--textSecondColor);
+    border: none;
+    background: transparent;
+}
+
+/* Кнопка отправки */
+.form button[type="submit"] {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: var(--textElementSize);
+    cursor: pointer;
+    transition: all 0.3s;
+    background: var(--buttonColor);
+    color: var(--textButtonColor);
+    box-shadow: 0 4px 10px var(--transparentTextShadowColor);
+    align-self: flex-end;
+    margin-top: 20px;
+    width: auto;
+    min-width: 200px;
+}
+
+.form button[type="submit"]:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px var(--buttonColor);
+}
+
+.form button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px 20px;
+        margin: 20px;
+    }
+
+    .container h1 {
+        font-size: var(--textSize);
+    }
+
+    .formGroup input[type="text"],
+    .formGroup input[type="date"],
+    .formGroup textarea {
+        padding: 10px 14px;
+        font-size: var(--textMiniSize);
+    }
+
+    .radioGroup {
+        gap: 15px;
+    }
+
+    .form button[type="submit"] {
+        width: 100%;
+        align-self: stretch;
+        font-size: var(--textSubSize);
+    }
+
+    .avatarPreview img {
+        width: 80px;
+        height: 80px;
+    }
+}

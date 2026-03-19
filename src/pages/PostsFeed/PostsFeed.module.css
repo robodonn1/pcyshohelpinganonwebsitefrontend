@@ -1,0 +1,10 @@
+.feedHeaders>header{
+    margin: 0;
+}
+
+.feedPage{
+    width: 1200px;
+
+    display: flex;
+    gap: 20px;
+}

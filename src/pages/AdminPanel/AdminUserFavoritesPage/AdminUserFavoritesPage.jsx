@@ -1,0 +1,67 @@
+import { useEffect, useState } from 'react';
+import { useParams, useNavigate } from 'react-router-dom';
+import axios from 'axios';
+import { useOutletContext } from 'react-router-dom';
+import styles from './AdminUserFavoritesPage.module.css';
+import usePostActions from '../../../utils/PostUtil';
+import PostElement from '../../PostsFeed/Components/PostsBlock/PostElement/PostElement';
+
+function AdminUserFavoritesPage() {
+    const { userId } = useParams();
+    const navigate = useNavigate();
+    const [posts, setPosts] = useState([]);
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState('');
+    const { user } = useOutletContext();
+    const { handleLike, handleFavorite, handleDelete } = usePostActions({ setPosts });
+
+    useEffect(() => {
+        const fetchFavorites = async () => {
+            setLoading(true);
+            try {
+                const res = await axios.get(`http://localhost:3000/admin/users/${userId}/favorites`, {
+                    withCredentials: true
+                });
+                if (res.data.success) {
+                    setPosts(res.data.posts);
+                } else {
+                    setError(res.data.error || 'Ошибка загрузки');
+                }
+            } catch (err) {
+                setError(err.response?.data?.error || err.message);
+            } finally {
+                setLoading(false);
+            }
+        };
+        fetchFavorites();
+    }, [userId]);
+
+    const handlePostClick = (postId) => {
+        navigate(`/post/${postId}`);
+    };
+
+    if (loading) return <p>Загрузка...</p>;
+    if (error) return <div className={styles.error}>{error}</div>;
+
+    return (
+        <div className={styles.container}>
+            <h1>Избранные посты пользователя</h1>
+            <div className={styles.postsGrid}>
+                {posts.map(post => (
+                    <div key={post.id} onClick={() => handlePostClick(post.id)}>
+                        <PostElement
+                            postData={post}
+                            user={user}
+                            onLike={handleLike}
+                            onFavorite={handleFavorite}
+                            onDelete={handleDelete}
+                        />
+                    </div>
+                ))}
+            </div>
+            {posts.length === 0 && <p>Пользователь не добавлял посты в избранное</p>}
+        </div>
+    );
+}
+
+export default AdminUserFavoritesPage;

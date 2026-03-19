@@ -1,0 +1,222 @@
+/* AboutPage.module.css */
+
+.aboutPage {
+    width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 180px;
+    margin: 180px auto;
+}
+
+/* Герой */
+.aboutHero {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.aboutHero img {
+    margin: 0;
+    width: 250px;
+    translate: -85px 0px;
+    transition: scale 1s, filter 0.35s, rotate 2s;
+}
+
+.aboutHero img:hover {
+    scale: 1.05;
+    rotate: 15deg;
+}
+
+.aboutHeroText {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.aboutHeroText h1 {
+    margin: 0;
+    max-width: 1000px;
+    /* чуть шире, так как текста больше */
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleSize);
+    color: var(--textColor);
+    transition: scale 0.4s;
+}
+
+.aboutHeroText h1:hover {
+    scale: 1.01;
+}
+
+.aboutHeroText p {
+    margin: 0;
+    max-width: 850px;
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSize);
+    color: var(--textSecondColor);
+    transition: scale 0.4s;
+}
+
+.aboutHeroText p:hover {
+    scale: 1.01;
+}
+
+/* Преимущества */
+.advantages {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.advantages>h1 {
+    margin: 0;
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleSize);
+    color: var(--textColor);
+    transition: scale 0.4s;
+}
+
+.advantages>h1:hover {
+    scale: 1.01;
+}
+
+.advanteges {
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.advantage {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+    border-radius: 16px;
+    background-color: var(--elementColor);
+    transition: scale 0.35s;
+}
+
+.advantage:hover {
+    scale: 1.01;
+}
+
+.advantage img {
+    width: 70px;
+    height: 70px;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: var(--buttonColor);
+    /* на случай, если иконка не загрузится, будет цветной фон */
+    object-fit: cover;
+}
+
+.advantageText {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.advantageText h2 {
+    margin: 0;
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    text-align: center;
+    font-size: var(--titleSubSize);
+    color: var(--textColor);
+}
+
+.advantageText p {
+    margin: 0;
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size: var(--textElementSize);
+    color: var(--textSecondColor);
+}
+
+/* Информация для обратной связи */
+.aboutInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.aboutInfo>h1 {
+    margin: 0;
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleSize);
+    color: var(--textColor);
+    transition: scale 0.4s;
+}
+
+.aboutInfo>h1:hover {
+    scale: 1.01;
+}
+
+.aboutInfoText {
+    background-color: var(--elementSecondColor);
+    border-radius: 16px;
+    padding: 30px;
+    transition: scale 0.35s;
+}
+
+.aboutInfoText:hover {
+    scale: 1.01;
+}
+
+.aboutInfoText table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textElementSize);
+    color: var(--textColor);
+}
+
+.aboutInfoText th {
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: var(--titleInSize);
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 2px solid var(--buttonSecondColor);
+    color: var(--textColor);
+    border-radius: 8px 8px 0 0;
+}
+
+.aboutInfoText th:first-child {
+    border-right: 2px solid var(--buttonSecondColor);
+}
+
+.aboutInfoText td {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--textSecondColor);
+    border-right: 2px solid var(--textSecondColor);
+}
+
+.aboutInfoText td:nth-child(even){
+    border-right: 0;
+}
+
+.aboutInfoText tr:last-child td {
+    border-bottom: none;
+}
+
+.aboutInfoText td:first-child {
+    font-weight: 600;
+    width: 200px;
+}

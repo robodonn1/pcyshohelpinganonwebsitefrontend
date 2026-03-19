@@ -1,0 +1,154 @@
+.feedHeaderBg {
+    position: relative;
+
+    width: 100%;
+    margin-bottom: 60px;
+    z-index: 10;
+
+    background-color: var(--mainColor);
+    box-shadow: 0px 5px 16px -10px var(--textSecondColor);
+}
+
+.feedHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 1200px;
+    height: 100px;
+}
+
+.categories {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 44px;
+}
+
+.categories .selected {
+    border-bottom: 1px solid var(--buttonColor);
+    color: var(--buttonColor);
+}
+
+.categories h1 {
+    margin: 0;
+    max-width: 265px;
+
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: calc(var(--textSize) * 0.7);
+    font-weight: 400;
+    text-align: center;
+
+    color: var(--textSecondColor);
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.filters {
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.filters button {
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 40%;
+    background-color: var(--buttonColor);
+    color: var(--textButtonColor);
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--titleSubSize);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: filter 0.2s, scale 0.2s;
+
+    &:hover{
+        scale: 1.05;
+        filter: brightness(0.98);
+    }
+
+    &:active{
+        scale: 1.06;
+        filter: brightness(0.9);
+    }
+}
+
+.searchInput label {
+    position: absolute;
+
+    color: var(--textSecondColor);
+    translate: 16px 9px;
+    height: 20px;
+    width: 20px;
+}
+
+.searchInput input {
+    padding: 12px 0px;
+    padding-left: 45px;
+    width: 204px;
+    border: 1px solid var(--textSecondColor);
+    border-radius: 32px;
+    background-color: var(--mainColor);
+
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--textSubSize);
+    color: var(--textSecondColor);
+}
+
+/* Контейнер для "Еще" */
+.moreContainer {
+    position: relative;
+    display: inline-block;
+}
+
+/* Выпадающий список */
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 8px;
+    background-color: var(--secondColor);
+    border: 1px solid var(--textSecondColor);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    min-width: 200px;
+    overflow: hidden;
+}
+
+/* Элементы списка */
+.dropdown div {
+    padding: 10px 16px;
+    font-family: "Comfortaa", sans-serif;
+    font-size: var(--textSubSize);
+    color: var(--textColor);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.dropdown div:hover {
+    background-color: var(--elementColor);
+}
+
+/* Выбранный элемент */
+.dropdown div.selectedItem {
+    background-color: var(--elementSecondColor);
+    font-weight: 500;
+    color: var(--buttonColor);
+}
