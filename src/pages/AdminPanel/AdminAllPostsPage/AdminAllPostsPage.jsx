@@ -18,7 +18,7 @@ function AdminAllPostsPage() {
         setLoading(true);
         try {
             const newOffset = reset ? 0 : offset;
-            const res = await axios.get('http://localhost:3000/admin/posts', {
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/posts', {
                 params: { offset: newOffset, limit: 20 },
                 withCredentials: true
             });
@@ -49,7 +49,7 @@ function AdminAllPostsPage() {
     const handleDeletePost = async (postId) => {
         if (!window.confirm('Вы уверены, что хотите удалить этот пост?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/posts/${postId}`, {
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/posts/${postId}`, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -64,7 +64,7 @@ function AdminAllPostsPage() {
 
     const handleLike = async (postId) => {
         try {
-            const res = await axios.post(`http://localhost:3000/posts/${postId}/like`, {}, { withCredentials: true });
+            const res = await axios.post(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${postId}/like`, {}, { withCredentials: true });
             if (res.data.success) {
                 setPosts(prevPosts =>
                     prevPosts.map(post => {
@@ -85,7 +85,7 @@ function AdminAllPostsPage() {
 
     const handleFavorite = async (postId) => {
         try {
-            const res = await axios.post(`http://localhost:3000/posts/${postId}/favorite`, {}, { withCredentials: true });
+            const res = await axios.post(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${postId}/favorite`, {}, { withCredentials: true });
             if (res.data.success) {
                 setPosts(prevPosts =>
                     prevPosts.map(post => {

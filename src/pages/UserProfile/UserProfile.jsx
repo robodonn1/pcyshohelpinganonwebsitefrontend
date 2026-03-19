@@ -30,8 +30,8 @@ function UserProfile() {
             setLoading(true);
 
             try {
-                const res = await axios.get(`http://localhost:3000/users/profile/${id}`, { withCredentials: true });
-                const resPosts = await axios.get(`http://localhost:3000/users/profile/${id}/posts`, { withCredentials: true });
+                const res = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/profile/${id}`, { withCredentials: true });
+                const resPosts = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/profile/${id}/posts`, { withCredentials: true });
 
                 if (res.data.success)
                     setUserProfile(res.data.profile);
@@ -58,7 +58,7 @@ function UserProfile() {
                 {/* Аватар и основная информация */}
                 <div className={styles.userInfo}>
                     <img
-                        src={userProfile?.user?.avatarUrl?.includes('localhost') ? userProfile?.user?.avatarUrl : `http://localhost:3000/${userProfile?.user?.avatarUrl}`}
+                        src={userProfile?.user?.avatarUrl?.includes('localhost') ? userProfile?.user?.avatarUrl : `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${userProfile?.user?.avatarUrl}`}
                         alt="Аватар"
                         className={styles.avatar}
                     />

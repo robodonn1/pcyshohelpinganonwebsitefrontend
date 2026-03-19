@@ -29,9 +29,9 @@ function PostsFeed() {
                 setIsLoading(true);
 
                 const [postsRes, tagsRes, categoriesRes] = await Promise.all([
-                    axios.get('http://localhost:3000/posts/posts', { withCredentials: true }),
-                    axios.get('http://localhost:3000/posts/tags', { withCredentials: true }),
-                    axios.get('http://localhost:3000/posts/categories', { withCredentials: true }),
+                    axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/posts', { withCredentials: true }),
+                    axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/tags', { withCredentials: true }),
+                    axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/categories', { withCredentials: true }),
                 ])
 
                 if (postsRes.data.success)

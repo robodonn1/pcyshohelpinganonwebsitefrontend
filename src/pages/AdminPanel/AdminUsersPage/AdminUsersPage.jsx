@@ -22,7 +22,7 @@ function AdminUsersPage() {
     const fetchUsers = async () => {
         setLoading(true);
         try {
-            const res = await axios.get('http://localhost:3000/admin/users', {
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users', {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -76,7 +76,7 @@ function AdminUsersPage() {
             };
             if (formData.password) payload.password = formData.password;
 
-            const res = await axios.post('http://localhost:3000/admin/users/edit', payload, {
+            const res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/edit', payload, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -93,7 +93,7 @@ function AdminUsersPage() {
     const handleDelete = async (userId) => {
         if (!window.confirm('Вы уверены, что хотите удалить этого пользователя?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/users/${userId}`, {
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}`, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -138,7 +138,7 @@ function AdminUsersPage() {
                             <div className={styles.field}>
                                 <span className={styles.label}>Аватар:</span>
                                 <img
-                                    src={user.avatarUrl?.includes('localhost') ? user.avatarUrl : `http://localhost:3000/${user.avatarUrl}`}
+                                    src={user.avatarUrl?.includes('localhost') ? user.avatarUrl : `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${user.avatarUrl}`}
                                     alt="avatar"
                                     className={styles.avatar}
                                 />

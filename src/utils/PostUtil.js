@@ -10,7 +10,7 @@ function usePostActions({ setPosts }) {
         }
 
         try {
-            const res = await axios.post(`http://localhost:3000/posts/${postId}/like`, {}, { withCredentials: true });
+            const res = await axios.post(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${postId}/like`, {}, { withCredentials: true });
             if (res.data.success) {
                 setPosts(prevPosts =>
                     prevPosts.map(post => {
@@ -36,7 +36,7 @@ function usePostActions({ setPosts }) {
         if (user?.isGuest) return;
 
         try {
-            const res = await axios.post(`http://localhost:3000/posts/${postId}/favorite`, {}, { withCredentials: true });
+            const res = await axios.post(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${postId}/favorite`, {}, { withCredentials: true });
             if (res.data.success) {
                 setPosts(prevPosts =>
                     prevPosts.map(post => {
@@ -64,7 +64,7 @@ function usePostActions({ setPosts }) {
         }
         setIsLoading(true);
         try {
-            const res = await axios.post(`http://localhost:3000/posts/${postId}/delete`, {}, { withCredentials: true });
+            const res = await axios.post(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${postId}/delete`, {}, { withCredentials: true });
             if (res.data.success) {
                 navigate('/feed');
             } else {

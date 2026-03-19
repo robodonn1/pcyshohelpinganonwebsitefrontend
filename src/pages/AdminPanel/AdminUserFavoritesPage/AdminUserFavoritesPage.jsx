@@ -19,7 +19,7 @@ function AdminUserFavoritesPage() {
         const fetchFavorites = async () => {
             setLoading(true);
             try {
-                const res = await axios.get(`http://localhost:3000/admin/users/${userId}/favorites`, {
+                const res = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}/favorites`, {
                     withCredentials: true
                 });
                 if (res.data.success) {

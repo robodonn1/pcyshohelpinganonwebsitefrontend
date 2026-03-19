@@ -15,7 +15,7 @@ function AdminUserDetailPage() {
     const fetchUser = async () => {
         setLoading(true);
         try {
-            const res = await axios.get(`http://localhost:3000/admin/users/${userId}/profile`, {
+            const res = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}/profile`, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -38,7 +38,7 @@ function AdminUserDetailPage() {
     const handleDeleteUser = async () => {
         if (!window.confirm('Вы уверены, что хотите полностью удалить пользователя?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/users/${userId}`, {
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}`, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -55,7 +55,7 @@ function AdminUserDetailPage() {
     const handleDeleteConfidential = async () => {
         if (!window.confirm('Удалить конфиденциальные данные?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/users/${userId}/confidential`, {
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}/confidential`, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -72,7 +72,7 @@ function AdminUserDetailPage() {
     const handleDeleteDoctor = async () => {
         if (!window.confirm('Удалить докторскую информацию и лицензию?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/users/${userId}/doctor`, {
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}/doctor`, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -89,7 +89,7 @@ function AdminUserDetailPage() {
     const handleDeleteLicense = async () => {
         if (!window.confirm('Удалить лицензию?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/users/${userId}/license`, {
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}/license`, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -118,7 +118,7 @@ function AdminUserDetailPage() {
         if (password) payload.password = password;
 
         try {
-            const res = await axios.post('http://localhost:3000/admin/users/edit', payload, {
+            const res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/edit', payload, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -146,7 +146,7 @@ function AdminUserDetailPage() {
         };
 
         try {
-            const res = await axios.post(`http://localhost:3000/admin/users/${userId}/confidential`, payload, {
+            const res = await axios.post(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}/confidential`, payload, {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -178,7 +178,7 @@ function AdminUserDetailPage() {
         };
 
         try {
-            const res = await axios.post(`http://localhost:3000/admin/users/${userId}/doctor`, payload, {
+            const res = await axios.post(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}/doctor`, payload, {
                 withCredentials: true
             });
             if (res.data.success) {

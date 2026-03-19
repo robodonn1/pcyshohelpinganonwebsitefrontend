@@ -30,7 +30,7 @@ function DoctorConfidentialPage() {
         const fetchIssuers = async () => {
             setLoading(true);
             try {
-                const res = await axios.get('http://localhost:3000/users/issuers', {
+                const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/issuers', {
                     withCredentials: true
                 });
                 if (res.data.success) {
@@ -55,7 +55,7 @@ function DoctorConfidentialPage() {
 
             try {
                 setLoading(true);
-                const res = await axios.get(`http://localhost:3000/users/getDoctor`, {
+                const res = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/getDoctor`, {
                     withCredentials: true
                 });
                 if (res.data.success && res.data.doctorConfidential) {
@@ -128,7 +128,7 @@ function DoctorConfidentialPage() {
 
         setSubmitting(true);
         try {
-            const res = await axios.post('http://localhost:3000/users/doctor-info', formData, {
+            const res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/doctor-info', formData, {
                 withCredentials: true,
                 headers: { 'Content-Type': 'application/json' }
             });

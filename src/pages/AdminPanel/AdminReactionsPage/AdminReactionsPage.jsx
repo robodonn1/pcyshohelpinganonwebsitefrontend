@@ -13,7 +13,7 @@ function AdminReactionsPage() {
     const fetchReactions = async () => {
         setLoading(true);
         try {
-            const res = await axios.get('http://localhost:3000/admin/reactions', { withCredentials: true });
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/reactions', { withCredentials: true });
             if (res.data.success) setReactions(res.data.reactions);
             else setError(res.data.error || 'Ошибка загрузки');
         } catch (err) {
@@ -40,9 +40,9 @@ function AdminReactionsPage() {
         try {
             let res;
             if (modal.type === 'create') {
-                res = await axios.post('http://localhost:3000/admin/reactions', formData, { withCredentials: true });
+                res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/reactions', formData, { withCredentials: true });
             } else {
-                res = await axios.put(`http://localhost:3000/admin/reactions/${modal.data.id}`, formData, { withCredentials: true });
+                res = await axios.put(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/reactions/${modal.data.id}`, formData, { withCredentials: true });
             }
             if (res.data.success) {
                 fetchReactions();
@@ -58,7 +58,7 @@ function AdminReactionsPage() {
     const handleDelete = async (reactionId) => {
         if (!window.confirm('Удалить реакцию?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/reactions/${reactionId}`, { withCredentials: true });
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/reactions/${reactionId}`, { withCredentials: true });
             if (res.data.success) fetchReactions();
             else setError(res.data.error || 'Ошибка удаления');
         } catch (err) {

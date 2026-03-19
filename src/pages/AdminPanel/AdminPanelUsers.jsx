@@ -19,7 +19,7 @@ function AdminPanel() {
     const fetchUsers = async () => {
         setLoading(true);
         try {
-            const res = await axios.get('http://localhost:3000/users/admin/getUsers', {
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/admin/getUsers', {
                 withCredentials: true
             });
             if (res.data.success) {
@@ -74,7 +74,7 @@ function AdminPanel() {
                 };
                 if (formData.password) payload.password = formData.password;
 
-                const res = await axios.post('http://localhost:3000/users/admin/editUser', payload, {
+                const res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/admin/editUser', payload, {
                     withCredentials: true
                 });
                 if (res.data.success) {
@@ -85,7 +85,7 @@ function AdminPanel() {
                 }
             } else {
                 // Создание
-                const res = await axios.post('http://localhost:3000/users/admin/createUser', {
+                const res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/admin/createUser', {
                     email: formData.email,
                     nickname: formData.nickname,
                     role: formData.role,
@@ -107,7 +107,7 @@ function AdminPanel() {
         if (!window.confirm('Вы уверены, что хотите удалить этого пользователя?')) return;
         try {
             // Предположим, что есть эндпоинт DELETE /users/admin/delete/:id (добавим позже)
-            const res = await axios.delete(`http://localhost:3000/users/admin/delete/${userId}`, {
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/admin/delete/${userId}`, {
                 withCredentials: true
             });
             if (res.data.success) {

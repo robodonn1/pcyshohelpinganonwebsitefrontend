@@ -25,7 +25,7 @@ function PostPage() {
         try {
             setLoading(true);
 
-            const res = await axios.get(`http://localhost:3000/posts/${id}`, { withCredentials: true });
+            const res = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${id}`, { withCredentials: true });
 
             if (res.data.success)
                 setPosts([res.data.post]);
@@ -51,7 +51,7 @@ function PostPage() {
         try {
             setLoading(true);
 
-            const res = await axios.post(`http://localhost:3000/posts/${id}/comments/create`,
+            const res = await axios.post(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${id}/comments/create`,
                 {
                     text: commentText,
                     commentType: selectedCategory
@@ -97,7 +97,7 @@ function PostPage() {
                                 (comment?.commentType == selectedCategory) && (
                                     <div className={styles.comment}>
                                         <div className={styles.author}>
-                                            <img src={comment.userInfo.avatarUrl.includes('localhost') ? comment.userInfo.avatarUrl : `http://localhost:3000/${comment.userInfo.avatarUrl}`} alt="Аватар" />
+                                            <img src={comment.userInfo.avatarUrl.includes('localhost') ? comment.userInfo.avatarUrl : `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${comment.userInfo.avatarUrl}`} alt="Аватар" />
                                             <div className={styles.authorText}>
                                                 <h1>{comment.userInfo.nickname}</h1>
                                                 <p>{formatDate(comment.createdAt)}</p>

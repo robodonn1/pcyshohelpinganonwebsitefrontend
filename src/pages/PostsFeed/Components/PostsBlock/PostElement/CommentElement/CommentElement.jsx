@@ -52,7 +52,7 @@ function CommentElement({ comment, currentUser, onReact, onEdit, onDelete, avail
         <div className={styles.comment}>
             <div className={styles.commentHeader}>
                 <div className={styles.author}>
-                    <img src={comment.userInfo.avatarUrl?.includes('localhost') ? comment.userInfo.avatarUrl : `http://localhost:3000/${comment.userInfo.avatarUrl}`} alt="avatar" />
+                    <img src={comment.userInfo.avatarUrl?.includes('localhost') ? comment.userInfo.avatarUrl : `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${comment.userInfo.avatarUrl}`} alt="avatar" />
                     <div className={styles.authorText}>
                         <h4>{comment.userInfo.nickname}</h4>
                         <span>{new Date(comment.createdAt).toLocaleString()}</span>

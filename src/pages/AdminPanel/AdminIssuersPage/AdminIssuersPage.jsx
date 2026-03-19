@@ -13,7 +13,7 @@ function AdminIssuersPage() {
     const fetchIssuers = async () => {
         setLoading(true);
         try {
-            const res = await axios.get('http://localhost:3000/admin/issuers', { withCredentials: true });
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/issuers', { withCredentials: true });
             if (res.data.success) setIssuers(res.data.issuers);
             else setError(res.data.error || 'Ошибка загрузки');
         } catch (err) {
@@ -40,9 +40,9 @@ function AdminIssuersPage() {
         try {
             let res;
             if (modal.type === 'create') {
-                res = await axios.post('http://localhost:3000/admin/issuers', formData, { withCredentials: true });
+                res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/issuers', formData, { withCredentials: true });
             } else {
-                res = await axios.put(`http://localhost:3000/admin/issuers/${modal.data.id}`, formData, { withCredentials: true });
+                res = await axios.put(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/issuers/${modal.data.id}`, formData, { withCredentials: true });
             }
             if (res.data.success) {
                 fetchIssuers();
@@ -58,7 +58,7 @@ function AdminIssuersPage() {
     const handleDelete = async (issuerId) => {
         if (!window.confirm('Удалить издателя?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/issuers/${issuerId}`, { withCredentials: true });
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/issuers/${issuerId}`, { withCredentials: true });
             if (res.data.success) fetchIssuers();
             else setError(res.data.error || 'Ошибка удаления');
         } catch (err) {

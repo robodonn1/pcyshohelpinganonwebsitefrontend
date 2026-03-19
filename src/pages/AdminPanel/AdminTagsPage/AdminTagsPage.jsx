@@ -13,7 +13,7 @@ function AdminTagsPage() {
     const fetchTags = async () => {
         setLoading(true);
         try {
-            const res = await axios.get('http://localhost:3000/admin/tags', { withCredentials: true });
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/tags', { withCredentials: true });
             if (res.data.success) setTags(res.data.tags);
             else setError(res.data.error || 'Ошибка загрузки');
         } catch (err) {
@@ -40,9 +40,9 @@ function AdminTagsPage() {
         try {
             let res;
             if (modal.type === 'create') {
-                res = await axios.post('http://localhost:3000/admin/tags', formData, { withCredentials: true });
+                res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/tags', formData, { withCredentials: true });
             } else {
-                res = await axios.put(`http://localhost:3000/admin/tags/${modal.data.id}`, formData, { withCredentials: true });
+                res = await axios.put(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/tags/${modal.data.id}`, formData, { withCredentials: true });
             }
             if (res.data.success) {
                 fetchTags();
@@ -58,7 +58,7 @@ function AdminTagsPage() {
     const handleDelete = async (tagId) => {
         if (!window.confirm('Удалить тег?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/tags/${tagId}`, { withCredentials: true });
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/tags/${tagId}`, { withCredentials: true });
             if (res.data.success) fetchTags();
             else setError(res.data.error || 'Ошибка удаления');
         } catch (err) {

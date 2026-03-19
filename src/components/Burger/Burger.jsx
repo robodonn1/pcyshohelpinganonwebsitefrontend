@@ -7,7 +7,7 @@ function Burger({ user, isLoading, error, handleSumbit }) {
         <>
             <div className={styles.burger}>
                 <div className={styles.user}>
-                    <img src={isLoading ? "" : user?.avatarUrl?.includes('localhost:3000') ? user?.avatarUrl : `http://localhost:3000/${user?.avatarUrl}`} alt="Аватар" />
+                    <img src={isLoading ? "" : user?.avatarUrl?.includes('cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev') ? user?.avatarUrl : `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${user?.avatarUrl}`} alt="Аватар" />
                     <div className={styles.userInfo}>
                         <h1>{user?.nickname}</h1>
                         <p>{user?.email}</p>

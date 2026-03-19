@@ -18,10 +18,10 @@ function AdminUserPostsPage() {
         const fetchPosts = async () => {
             setLoading(true);
             try {
-                const res = await axios.get(`http://localhost:3000/admin/users/${userId}/posts`, {
+                const res = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/users/${userId}/posts`, {
                     withCredentials: true
                 });
-                const resu = await axios.get(`http://localhost:3000/users/profile/${userId}`);
+                const resu = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/profile/${userId}`);
                 if (res.data.success) {
                     setPosts(res.data.posts);
                 } else {

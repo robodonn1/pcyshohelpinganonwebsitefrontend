@@ -13,7 +13,7 @@ function AdminCategoriesPage() {
     const fetchCategories = async () => {
         setLoading(true);
         try {
-            const res = await axios.get('http://localhost:3000/admin/categories', { withCredentials: true });
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/categories', { withCredentials: true });
             if (res.data.success) setCategories(res.data.categories);
             else setError(res.data.error || 'Ошибка загрузки');
         } catch (err) {
@@ -40,9 +40,9 @@ function AdminCategoriesPage() {
         try {
             let res;
             if (modal.type === 'create') {
-                res = await axios.post('http://localhost:3000/admin/categories', formData, { withCredentials: true });
+                res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/categories', formData, { withCredentials: true });
             } else {
-                res = await axios.put(`http://localhost:3000/admin/categories/${modal.data.id}`, formData, { withCredentials: true });
+                res = await axios.put(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/categories/${modal.data.id}`, formData, { withCredentials: true });
             }
             if (res.data.success) {
                 fetchCategories();
@@ -58,7 +58,7 @@ function AdminCategoriesPage() {
     const handleDelete = async (categoryId) => {
         if (!window.confirm('Удалить категорию?')) return;
         try {
-            const res = await axios.delete(`http://localhost:3000/admin/categories/${categoryId}`, { withCredentials: true });
+            const res = await axios.delete(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/categories/${categoryId}`, { withCredentials: true });
             if (res.data.success) fetchCategories();
             else setError(res.data.error || 'Ошибка удаления');
         } catch (err) {

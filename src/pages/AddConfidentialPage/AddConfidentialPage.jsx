@@ -35,7 +35,7 @@ function ConfidentialForm() {
         const fetchProfile = async () => {
             try {
                 setLoading(true);
-                const res = await axios.get(`http://localhost:3000/users/profile/${user.user?.id}`, { withCredentials: true });
+                const res = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/profile/${user.user?.id}`, { withCredentials: true });
                 if (res.data.success) {
                     const profile = res.data.profile;
                     if (profile.confidential) {
@@ -130,8 +130,8 @@ function ConfidentialForm() {
 
         try {
             const url = isEditing
-                ? 'http://localhost:3000/users/editConfidential'
-                : 'http://localhost:3000/users/addConfidential';
+                ? 'http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/editConfidential'
+                : 'http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/addConfidential';
             const res = await axios.post(url, data, {
                 withCredentials: true,
                 headers: { 'Content-Type': 'multipart/form-data' },
@@ -222,7 +222,7 @@ function ConfidentialForm() {
                     {(avatarPreview || existingAvatar) && (
                         <div className={styles.avatarPreview}>
                             <img
-                                src={avatarPreview || (existingAvatar && `http://localhost:3000/${existingAvatar}`)}
+                                src={avatarPreview || (existingAvatar && `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${existingAvatar}`)}
                                 alt="preview"
                                 style={{ maxWidth: '100px', maxHeight: '100px', borderRadius: '50%' }}
                             />

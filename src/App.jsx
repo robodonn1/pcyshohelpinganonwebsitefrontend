@@ -32,7 +32,7 @@ function HeaderAndFooter() {
     const getUser = async () => {
         try {
             setLoading(true);
-            const res = await axios.get('http://localhost:3000/users/curUser', { withCredentials: true });
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/curUser', { withCredentials: true });
 
             if (res.data.success)
                 setUser(res.data);

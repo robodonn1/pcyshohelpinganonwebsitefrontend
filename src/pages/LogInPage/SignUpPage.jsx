@@ -65,7 +65,7 @@ function SignUpPage() {
         try {
             setIsLoading(true);
 
-            const res = await axios.post('http://localhost:3000/users/createAccount', {
+            const res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/createAccount', {
                 email: formData.email,
                 nickname: formData.nickname,
                 password: formData.password,

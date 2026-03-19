@@ -11,7 +11,7 @@ function AdminLicensesPage() {
     const fetchLicenses = async () => {
         setLoading(true);
         try {
-            const res = await axios.get('http://localhost:3000/admin/licenses', { withCredentials: true });
+            const res = await axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/licenses', { withCredentials: true });
             if (res.data.success) {
                 setLicenses(res.data.licenses);
             } else {
@@ -30,7 +30,7 @@ function AdminLicensesPage() {
 
     const handleStatusChange = async (licenseId, newStatus) => {
         try {
-            const res = await axios.patch(`http://localhost:3000/admin/licenses/${licenseId}`,
+            const res = await axios.patch(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/admin/licenses/${licenseId}`,
                 { status: newStatus },
                 { withCredentials: true }
             );

@@ -30,8 +30,8 @@ function PostForm() {
         const fetchCommonData = async () => {
             try {
                 const [catRes, tagsRes] = await Promise.all([
-                    axios.get('http://localhost:3000/posts/categories', { withCredentials: true }),
-                    axios.get('http://localhost:3000/posts/tags', { withCredentials: true })
+                    axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/categories', { withCredentials: true }),
+                    axios.get('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/tags', { withCredentials: true })
                 ]);
                 if (catRes.data.success) {
                     setCategories(catRes.data.categories);
@@ -54,7 +54,7 @@ function PostForm() {
             const fetchPost = async () => {
                 try {
                     setLoading(true);
-                    const res = await axios.get(`http://localhost:3000/posts/${id}`, { withCredentials: true });
+                    const res = await axios.get(`http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${id}`, { withCredentials: true });
                     if (res.data.success) {
                         const post = res.data.post;
                         setFormData({
@@ -140,8 +140,8 @@ function PostForm() {
 
         try {
             const url = isEditing
-                ? `http://localhost:3000/posts/${id}/edit`
-                : 'http://localhost:3000/posts/create';
+                ? `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/${id}/edit`
+                : 'http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/posts/create';
 
             // ✅ Используем form (FormData) для обоих случаев
             const res = await axios.post(url, form, {

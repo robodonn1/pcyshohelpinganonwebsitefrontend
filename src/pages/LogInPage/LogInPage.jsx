@@ -28,7 +28,7 @@ function LogInPage() {
         try {
             setIsLoading(true);
 
-            const res = await axios.post('http://localhost:3000/users/login', {
+            const res = await axios.post('http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/users/login', {
                 email: formData.email,
                 password: formData.password,
             }, { withCredentials: true });

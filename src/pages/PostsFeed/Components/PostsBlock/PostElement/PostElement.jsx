@@ -82,7 +82,7 @@ function PostElement({ postData, user, onLike, onFavorite, onDelete }) {
 
     const handleImageClick = (e, imageUrl) => {
         e.stopPropagation();
-        setSelectedImage(imageUrl.includes('localhost') ? imageUrl : `http://localhost:3000/${imageUrl}`)
+        setSelectedImage(imageUrl.includes('localhost') ? imageUrl : `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${imageUrl}`)
     }
 
     return (
@@ -93,11 +93,11 @@ function PostElement({ postData, user, onLike, onFavorite, onDelete }) {
                         <img
                             src={!postData.authorUser
                                 ? (
-                                    `http://localhost:3000/serverFiles/users/guest/ava.png`
+                                    `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/serverFiles/users/guest/ava.png`
                                 ) : (
                                     postData.authorUser?.avatarUrl?.includes('localhost')
                                         ? postData.authorUser.avatarUrl
-                                        : `http://localhost:3000/${postData.authorUser?.avatarUrl}`
+                                        : `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${postData.authorUser?.avatarUrl}`
                                 )
                             }
                             alt="Аватар"
@@ -140,7 +140,7 @@ function PostElement({ postData, user, onLike, onFavorite, onDelete }) {
                             {images.map((image, index) => (
                                 <div key={index} className={styles.imageWrapper}>
                                     <img
-                                        src={image.url.includes('localhost') ? image.url : `http://localhost:3000/${image.url}`}
+                                        src={image.url.includes('localhost') ? image.url : `http://cfe10936-961a-4087-88c0-a4fdc3d9386a-00-gngmyr8wnp5.pike.replit.dev/${image.url}`}
                                         alt={`post-image-${index}`}
                                         onClick={(e) => handleImageClick(e, image.url)}
                                         loading="lazy"
