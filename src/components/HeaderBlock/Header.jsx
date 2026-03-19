@@ -25,7 +25,7 @@ function Header({ user, loading, handleUserUpdate }) {
             if (res.data.success) {
                 setShowBurger(false);
                 handleUserUpdate();
-                setTimeout(() => navigate('/'), 10)
+                setTimeout(() => navigate('/'), 150)
             }
             else
                 setError(res.data.error);

@@ -84,8 +84,8 @@ function PostPage() {
                 <div className={styles.commentSection}>
                     <form onSubmit={handleSubmit}>
                         <label htmlFor="text">Написать комментарий</label>
-                        <textarea name="text" id="" style={{ resize: 'none' }} value={commentText} onInput={(e) => setCommentText(e.target.value)} maxLength={1000}/>
-                        <button type="submit" disabled={!user.isGuest && selectedCategory == 'doctor' && !user.isDoctor}>Отправить</button>
+                        <textarea name="text" id="" style={{ resize: 'none' }} value={commentText} onInput={(e) => setCommentText(e.target.value)} maxLength={1000} />
+                        <button type="submit" disabled={!user.isGuest && selectedCategory == 'doctor' && !(user.isDoctor || user.isAdmin)} style={!user.isGuest && selectedCategory == 'doctor' && !(user.isDoctor || user.isAdmin) ? { filter: 'brightness(0.8)' } : { filter: 'brightness(1)' }}>Отправить</button>
                     </form>
                     <div className={styles.commentTypes}>
                         <h1 className={selectedCategory == 'user' ? styles.selected : ''} onClick={() => setSelectedCategory('user')}>Общее</h1>
@@ -94,23 +94,18 @@ function PostPage() {
                     <div className={styles.comments}>
                         {
                             posts[0]?.comments?.map(comment => (
-                                <div className={styles.comment}>
-                                    <div className={styles.author}>
-                                        <img src={comment.userInfo.avatarUrl.includes('localhost') ? comment.userInfo.avatarUrl : `http://localhost:3000/${comment.userInfo.avatarUrl}`} alt="Аватар" />
-                                        <div className={styles.authorText}>
-                                            <h1>{comment.userInfo.nickname}</h1>
-                                            <p>{formatDate(comment.createdAt)}</p>
+                                (comment?.commentType == selectedCategory) && (
+                                    <div className={styles.comment}>
+                                        <div className={styles.author}>
+                                            <img src={comment.userInfo.avatarUrl.includes('localhost') ? comment.userInfo.avatarUrl : `http://localhost:3000/${comment.userInfo.avatarUrl}`} alt="Аватар" />
+                                            <div className={styles.authorText}>
+                                                <h1>{comment.userInfo.nickname}</h1>
+                                                <p>{formatDate(comment.createdAt)}</p>
+                                            </div>
                                         </div>
+                                        <h1>{comment.text}</h1>
                                     </div>
-                                    <h1>{comment.text}</h1>
-                                    <div className={styles.commentButtons}>
-                                        <button>Ответить</button>
-                                        <button>Поставить реакцию</button>
-                                    </div>
-                                    <div className={styles.commentsReplaies}>
-                                        
-                                    </div>
-                                </div>
+                                )
                             ))
                         }
                     </div>
